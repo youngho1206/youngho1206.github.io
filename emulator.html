@@ -119,6 +119,7 @@ body.mob.fs.port #rot{display:flex}
 #fr.rs{margin:auto!important;box-shadow:0 0 0 1px rgba(255,255,255,.14),0 0 40px rgba(0,0,0,.6)}
 #vscreen.rs canvas{width:var(--rw)!important;height:var(--rh)!important;max-width:none;object-fit:fill;box-shadow:0 0 0 1px rgba(255,255,255,.14)}
 /* 해상도 선택창 */
+#resdlg,#bRes,#pRes{display:none!important}
 #resdlg{position:absolute;inset:0;z-index:60;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(0,0,0,.72);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
 #resdlg.on{display:flex}
 #resdlg .rbox{width:min(440px,100%);max-height:100%;overflow:auto;text-align:center;padding:26px 22px 20px;border-radius:22px;border:1px solid var(--line);background:rgba(20,18,14,.96);box-shadow:0 24px 70px rgba(0,0,0,.7);color:var(--fg);font-family:var(--sans)}
@@ -1415,7 +1416,7 @@ addEventListener('keydown',e=>{if(e.key==='Escape')winClose()});
  const SZ={'640':[640,480],'800':[800,600]};
  const NM={full:'원본',800:'800×600',640:'640×480'};
  let mode='full',skip=false;
- try{mode=localStorage.getItem('resMode')||'full';skip=localStorage.getItem('resSkip')==='1'}catch(_){}
+ mode='full';skip=true;/* 해상도 선택창 사용 안 함: 항상 원본(꽉 채움) */
  if(!NM[mode])mode='full';
  const $$=id=>document.getElementById(id);
  function save(){try{localStorage.setItem('resMode',mode);localStorage.setItem('resSkip',skip?'1':'0')}catch(_){}}
@@ -1474,7 +1475,6 @@ addEventListener('keydown',e=>{if(e.key==='Escape')winClose()});
   const el=$$(id);let was=el.classList.contains('show');
   new MutationObserver(()=>{
    const now=el.classList.contains('show');
-   if(now&&!was&&!skip)setTimeout(open,350);
    if(!now&&was&&dlg.parentNode===el)close();
    was=now;setTimeout(apply,60);
   }).observe(el,{attributes:true,attributeFilter:['class']});
