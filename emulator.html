@@ -444,23 +444,27 @@ html #rp.cbg{background:#050a2a var(--rpbg) center/cover no-repeat}
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@1,800;1,900&family=Noto+Sans+KR:wght@500;700;800;900&display=swap">
 <link rel="stylesheet" href="cutegame.css?v=1">
 <style id="dropskin">
-/* ===== 게임 파일 불러오기 화면 : 겨울밤 게임방 배경 + 수정 구슬 버튼 ===== */
-:root[data-cg="emu"]:not(#cg):not(#cg) #drop{background:#2c1a80 url(emuwall/drop_bg.webp) 50% 0/cover no-repeat;gap:12px}
-@media (min-aspect-ratio:1/1){:root[data-cg="emu"]:not(#cg):not(#cg) #drop{background-position:50% 28%}}
-:root[data-cg="emu"]:not(#cg):not(#cg) #drop h2{font:700 clamp(26px,6.8vw,38px)/1.15 'Fredoka','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif;color:#fff;letter-spacing:.01em;margin:10px 0 0;
- text-shadow:0 2px 0 #7a4cf0,0 0 10px rgba(190,150,255,.95),0 0 26px rgba(150,90,255,.8)}
-:root[data-cg="emu"]:not(#cg):not(#cg) #drop h2:before,:root[data-cg="emu"]:not(#cg):not(#cg) #drop h2:after{content:"❄";display:inline-block;font-size:.72em;margin:0 .45em;color:#d9ecff;vertical-align:.08em;text-shadow:0 0 8px #9fd0ff,0 0 18px #b58cff}
-:root[data-cg="emu"]:not(#cg):not(#cg) #drop p{color:#e8defe;font-weight:400;font-size:clamp(13px,3.5vw,15px);line-height:1.75;text-shadow:0 1px 8px rgba(24,6,70,.85)}
-:root[data-cg="emu"]:not(#cg):not(#cg) #drop #dBtn{display:inline-flex;align-items:center;justify-content:center;gap:6px;white-space:nowrap;
- width:min(60vw,240px);aspect-ratio:900/261;height:auto;padding:0 14%;margin:6px 0 0;border:0;border-radius:0;
- background:url(emuwall/drop_btn.webp) 50% 50%/100% 100% no-repeat;box-shadow:none;
- color:#fff;font:700 clamp(12.5px,3.6vw,15px) 'Fredoka','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif;letter-spacing:0;
- text-shadow:0 2px 0 rgba(62,24,170,.9),0 0 8px rgba(255,255,255,.5);
- filter:drop-shadow(0 6px 10px rgba(110,50,230,.55));-webkit-tap-highlight-color:transparent;transition:transform .15s,filter .2s}
-:root[data-cg="emu"]:not(#cg):not(#cg) #drop #dBtn:hover{transform:scale(1.04);filter:brightness(1.12) drop-shadow(0 8px 14px rgba(150,90,255,.75))}
-:root[data-cg="emu"]:not(#cg):not(#cg) #drop #dBtn:active{transform:scale(.96);filter:brightness(1.2) drop-shadow(0 3px 6px rgba(110,50,230,.6))}
-:root[data-cg="emu"]:not(#cg):not(#cg) #drop #dExt{color:#cbb9ff;font-size:clamp(12.5px,3.3vw,14px);font-weight:400}
-:root[data-cg="emu"]:not(#cg):not(#cg) #drop.over{outline:3px dashed #d9b8ff;outline-offset:-16px}
+/* ===== 게임 파일 불러오기 화면 : HANARO ONE 게임방 배경 + 네온 글라스 캡슐 버튼 ===== */
+:root[data-cg="emu"]:not(#cg):not(#cg) #drop{background:radial-gradient(ellipse at 50% 50%,rgba(10,8,60,.35),rgba(10,8,60,0) 70%),url(emuwall/hanaro_drop_bg.webp) 50% 50%/cover no-repeat,#12106a;gap:0;padding:16px 16px 28px;overflow:auto}
+:root[data-cg="emu"]:not(#cg):not(#cg) #drop:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,6,52,.30),rgba(8,6,52,.52));pointer-events:none}
+:root[data-cg="emu"]:not(#cg):not(#cg) #drop>*{position:relative}
+:root[data-cg="emu"]:not(#cg):not(#cg) #drop .big{display:none}
+:root[data-cg="emu"]:not(#cg):not(#cg) #drop .dLogo{display:block;width:min(70vw,460px);height:auto;margin:0 0 4px;filter:drop-shadow(0 4px 18px rgba(90,80,255,.45))}
+:root[data-cg="emu"]:not(#cg):not(#cg) #drop .dLine{width:min(78vw,520px);height:2px;margin:0 0 14px;background:linear-gradient(90deg,transparent,#6a8dff 25%,#b27cff 50%,#6a8dff 75%,transparent);box-shadow:0 0 12px rgba(130,110,255,.8)}
+:root[data-cg="emu"]:not(#cg):not(#cg) #drop h2{display:flex;align-items:center;justify-content:center;gap:.6em;font:700 clamp(28px,5.2vw,46px)/1.15 'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif;color:#fff;letter-spacing:.01em;margin:0 0 8px;text-shadow:0 2px 10px rgba(20,10,90,.8)}
+:root[data-cg="emu"]:not(#cg):not(#cg) #drop h2:before,:root[data-cg="emu"]:not(#cg):not(#cg) #drop h2:after{content:"";display:block;width:.95em;height:.7em;margin:0;background:#9a72ff;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 11 8'%3E%3Cpath d='M2 0h1v1h1v1h3V1h1V0h1v1h-1v1h1v1h1v3h-1V5h-1v2h-2V6H5v1H3V5H2v1H1V3h1V2H1V1h1z' fill='%23000'/%3E%3Cpath d='M3 3h1v1H3zm4 0h1v1H7z' fill='%23fff'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 11 8'%3E%3Cpath d='M2 0h1v1h1v1h3V1h1V0h1v1h-1v1h1v1h1v3h-1V5h-1v2h-2V6H5v1H3V5H2v1H1V3h1V2H1V1h1z' fill='%23000'/%3E%3Cpath d='M3 3h1v1H3zm4 0h1v1H7z' fill='%23fff'/%3E%3C/svg%3E") center/contain no-repeat;filter:drop-shadow(0 0 6px rgba(150,110,255,.9))}
+:root[data-cg="emu"]:not(#cg):not(#cg) #drop p{color:#dcd8ff;font-weight:400;font-size:clamp(13px,2.1vw,16px);line-height:1.7;max-width:min(88vw,520px);margin:0 0 18px;text-shadow:0 1px 8px rgba(12,6,70,.9)}
+:root[data-cg="emu"]:not(#cg):not(#cg) #drop #dBtn{display:flex;align-items:center;justify-content:space-between;gap:10px;white-space:nowrap;width:min(94vw,640px);aspect-ratio:1800/440;height:auto;padding:0 calc(min(94vw,640px)*.15);margin:0 0 -4px;border:0;border-radius:0;background:url(emuwall/hanaro_btn.webp) 50% 50%/100% 100% no-repeat;box-shadow:none;color:#fff;font:700 clamp(15px,2.5vw,22px) 'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif;letter-spacing:0;text-shadow:0 1px 6px rgba(20,10,90,.8);cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .15s,filter .2s}
+:root[data-cg="emu"]:not(#cg):not(#cg) #drop #dBtn svg{flex:none;width:1.5em;height:1.5em;display:block}
+:root[data-cg="emu"]:not(#cg):not(#cg) #drop #dBtn .tx{flex:1;text-align:center}
+:root[data-cg="emu"]:not(#cg):not(#cg) #drop #dBtn:hover{transform:scale(1.025);filter:brightness(1.12)}
+:root[data-cg="emu"]:not(#cg):not(#cg) #drop #dBtn:active{transform:scale(.97);filter:brightness(1.2)}
+:root[data-cg="emu"]:not(#cg):not(#cg) #drop .dSep{width:min(70vw,440px);height:1px;margin:0 0 12px;background:linear-gradient(90deg,transparent,rgba(190,180,255,.5),transparent)}
+:root[data-cg="emu"]:not(#cg):not(#cg) #drop #dExt{color:#d3cdf5;font-size:clamp(12.5px,1.9vw,15px);font-weight:400;white-space:pre-line;margin:0 0 26px}
+:root[data-cg="emu"]:not(#cg):not(#cg) #drop #dBack{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 30px;border-radius:999px;border:1.5px solid rgba(130,120,255,.75);background:rgba(18,14,90,.62);color:#fff;font:600 clamp(13px,1.9vw,16px) 'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif;cursor:pointer;box-shadow:0 0 14px rgba(110,90,255,.35),inset 0 0 12px rgba(120,100,255,.18);-webkit-tap-highlight-color:transparent;transition:transform .15s,filter .2s}
+:root[data-cg="emu"]:not(#cg):not(#cg) #drop #dBack:hover{filter:brightness(1.2)}:root[data-cg="emu"]:not(#cg):not(#cg) #drop #dBack:active{transform:scale(.97)}
+:root[data-cg="emu"]:not(#cg):not(#cg) #drop.over{outline:3px dashed #b9a8ff;outline-offset:-16px}
+@media (max-height:620px){:root[data-cg="emu"]:not(#cg):not(#cg) #drop .dLogo{width:min(46vw,300px)}:root[data-cg="emu"]:not(#cg):not(#cg) #drop p{margin-bottom:8px}:root[data-cg="emu"]:not(#cg):not(#cg) #drop #dExt{margin-bottom:12px}}
 </style>
 </head>
 <body>
@@ -535,10 +539,14 @@ html #rp.cbg{background:#050a2a var(--rpbg) center/cover no-repeat}
   <div id="stage">
     <div id="drop">
       <div class="big" id="dIcon"></div>
+      <img class="dLogo" src="emuwall/hanaro_logo.webp" alt="HANARO ONE" draggable="false">
+      <div class="dLine" aria-hidden="true"></div>
       <h2 id="dName"></h2>
       <p>게임 ROM 파일(.zip 포함)을 아래 버튼으로 선택하거나 이 화면에 끌어다 놓으세요</p>
-      <button class="btn" id="dBtn">📂 게임 파일 불러오기</button>
+      <button class="btn" id="dBtn" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 6.2c0-1 .8-1.7 1.7-1.7h5.1l2 2.3h8.5c1 0 1.7.8 1.7 1.7v1.2H2.5z" fill="#cfd3ff"/><path d="M1.6 10.2h20.8c.8 0 1.4.8 1.2 1.6l-1.5 7c-.2.9-1 1.5-1.9 1.5H3.8c-.9 0-1.7-.6-1.9-1.5l-1.5-7c-.2-.8.4-1.6 1.2-1.6z" fill="#fff"/></svg><span class="tx">게임 파일 불러오기</span><svg viewBox="0 0 24 24" aria-hidden="true" style="width:1.1em;height:1.1em;opacity:.85"><path d="M8.5 4l8 8-8 8" fill="none" stroke="#e6e4ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <div class="dSep" aria-hidden="true"></div>
       <p id="dExt"></p>
+      <button class="btn" id="dBack" type="button">← 목록으로 돌아가기</button>
     </div>
     <iframe id="fr" allow="autoplay; gamepad; fullscreen"></iframe>
     <div id="rot">가로로 돌려주세요.<button type="button">확인</button></div>
@@ -662,7 +670,7 @@ function closeEmu(){
  if(document.fullscreenElement||document.webkitFullscreenElement)exitFs();
  fr.src='about:blank';emu.classList.remove('show','pfs');document.body.classList.remove('fs');
 }
-$('#bHome').onclick=()=>{closeEmu()};
+$('#bHome').onclick=()=>{closeEmu()};$('#dBack').onclick=()=>{closeEmu()};
 addEventListener('popstate',()=>{if(emu.classList.contains('show'))closeEmu()});
 
 function pick(){$('#romIn').value='';$('#romIn').click()}
@@ -1615,7 +1623,7 @@ addEventListener('keydown',e=>{if(e.key==='Escape')winClose()});
   var pf=document.querySelector('#pbar [data-a="fs"]');if(pf)pf.after(mkEx());
  }
  var st=document.createElement('style');
- st.textContent='.arc,#pagebg,#rp{display:none!important}#emu #bHome{display:none!important}body{background:#000!important}html.embed-nores #resdlg{display:none!important}';
+ st.textContent='.arc,#pagebg,#rp{display:none!important}#emu #bHome,#emu #dBack{display:none!important}body{background:#000!important}html.embed-nores #resdlg{display:none!important}';
  document.head.appendChild(st);
  /* 창으로 열릴 때는 해상도 선택창이 롬 선택을 가리지 않도록 처음 한 번은 숨깁니다(상단 '해상도' 버튼으로는 계속 열 수 있음) */
  document.documentElement.classList.add('embed-nores');
