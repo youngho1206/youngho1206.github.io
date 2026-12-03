@@ -353,58 +353,95 @@ html.emuopen #rp{display:none}
  .rp-grid{grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:18px 12px}
 }
 
-/* ===== 시안(게임 에뮬레이터 선택) 디자인 : 16:9 배경 위에 실제 버튼·기종 타일을 올림 ===== */
-html #rp{--u:calc(min(100vw,177.7778vh) / 1672);--rpdef:url(emuicons/bg2.webp);background:#2f8ef0 var(--rpbg,var(--rpdef)) center/cover no-repeat;overflow:hidden}
-#rp .st{position:absolute;inset:0;--y0:calc(50% - var(--u)*470.5)}
-#rp .bk{position:absolute;left:calc(var(--u)*30);bottom:calc(var(--u)*26);width:calc(var(--u)*242);height:calc(var(--u)*76);border:calc(var(--u)*3) solid #fff;border-radius:calc(var(--u)*38);background:linear-gradient(180deg,rgba(255,255,255,.88),rgba(214,234,255,.82));color:#1f4e84;font:700 max(12px,calc(var(--u)*26)) 'Fredoka','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif;box-shadow:0 calc(var(--u)*6) calc(var(--u)*16) rgba(20,70,160,.35);cursor:pointer;transition:background .2s,transform .15s}
-#rp .bk:hover{background:#fff;transform:translateY(-2px)}
-#rp .bk:active{transform:scale(.97)}
-#rp .bk span{display:inline}
-#rp .ttl2{position:absolute;right:calc(var(--u)*32);width:calc(var(--u)*940);top:calc(var(--y0) + var(--u)*20);text-align:center;pointer-events:none;font-family:'Fredoka','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif}
-#rp .ttl2 .t1{display:inline-flex;align-items:center;gap:calc(var(--u)*16);font-weight:700;font-size:max(22px,calc(var(--u)*68));line-height:1.1;letter-spacing:.01em;color:#fff;-webkit-text-stroke:max(5px,calc(var(--u)*13)) #2c6fd8;paint-order:stroke fill;text-shadow:0 calc(var(--u)*6) 0 #1b4aa6,0 calc(var(--u)*12) calc(var(--u)*20) rgba(10,50,150,.55)}
-#rp .ttl2 .t1 i{font-style:normal;font-size:.9em;-webkit-text-stroke:0;filter:drop-shadow(0 calc(var(--u)*4) calc(var(--u)*6) rgba(10,50,150,.5))}
-#rp .ttl2 .t2{display:block;width:max-content;max-width:100%;margin:calc(var(--u)*12) auto 0;padding:calc(var(--u)*8) calc(var(--u)*34);border-radius:99px;border:max(2px,calc(var(--u)*3)) solid rgba(255,255,255,.9);background:linear-gradient(180deg,#4a8cf0,#2456b8);color:#fff;font-weight:600;font-size:max(12px,calc(var(--u)*27));letter-spacing:.02em;box-shadow:0 calc(var(--u)*6) calc(var(--u)*16) rgba(10,50,150,.4),inset 0 1px 0 rgba(255,255,255,.45)}
-#rp .tb{position:absolute;right:calc(var(--u)*32);width:calc(var(--u)*940);top:calc(var(--y0) + var(--u)*872);display:flex;justify-content:center;gap:calc(var(--u)*10)}
-#rp .tb .rp-nav{font-size:max(10px,calc(var(--u)*17));padding:calc(var(--u)*9) calc(var(--u)*14);color:#1f4e84;background:rgba(255,255,255,.62)}
-#rp .pn{position:absolute;right:calc(var(--u)*32);top:calc(var(--y0) + var(--u)*205);width:calc(var(--u)*940);height:calc(var(--u)*650);border-radius:calc(var(--u)*34);background:linear-gradient(180deg,rgba(216,233,254,.84),rgba(236,247,253,.84));-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:calc(var(--u)*4) solid #77abf0;box-shadow:inset 0 0 0 calc(var(--u)*3) rgba(255,255,255,.75),0 calc(var(--u)*10) calc(var(--u)*30) rgba(20,70,160,.35)}
-#rp .sc{position:absolute;inset:calc(var(--u)*14) calc(var(--u)*8) calc(var(--u)*14) calc(var(--u)*22);overflow-y:auto;padding:0 calc(var(--u)*10) 0 0;scrollbar-width:thin;scrollbar-color:#5b9bf0 #cfe3fb}
-#rp .sc::-webkit-scrollbar{width:max(8px,calc(var(--u)*14))}
-#rp .sc::-webkit-scrollbar-track{background:#cfe3fb;border-radius:99px}
-#rp .sc::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#8fc3ff,#4d8fee);border-radius:99px;border:2px solid #e8f3ff}
-#rp .stt{position:absolute;width:calc(var(--u)*84);height:calc(var(--u)*84);pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 6l7.5 16.5 18 2-13.4 12.2 3.8 17.8L32 45.2 16.1 54.5l3.8-17.8L6.5 24.5l18-2z' fill='%23ffe27a' stroke='%23ffb347' stroke-width='4' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;filter:drop-shadow(0 3px 4px rgba(60,120,200,.35))}
-#rp .s1{left:calc(100% - var(--u)*1014);top:calc(var(--y0) + var(--u)*163)}#rp .s2{left:calc(100% - var(--u)*74);top:calc(var(--y0) + var(--u)*163)}#rp .s3{left:calc(100% - var(--u)*1014);top:calc(var(--y0) + var(--u)*813)}#rp .s4{left:calc(100% - var(--u)*74);top:calc(var(--y0) + var(--u)*813)}
-#rp .sc .rp-sec{margin:calc(var(--u)*10) calc(var(--u)*4) calc(var(--u)*12);font-size:max(11px,calc(var(--u)*17));color:#2f6fb5;text-shadow:0 1px 0 #fff}
-#rp .sc .rp-sec::after{background:linear-gradient(90deg,#7fb2f0,rgba(127,178,240,0))}
-#rp .sc .rp-sec:not(:first-child){margin-top:calc(var(--u)*26)}
-#rp .sc .rp-ft{margin-top:calc(var(--u)*28);color:#4a78b0;text-shadow:none;font-size:max(10px,calc(var(--u)*14))}
-#rp .rp-grid{grid-template-columns:repeat(4,1fr);gap:calc(var(--u)*18)}
-#rp .rp-it{transition:transform .18s,filter .2s}
-#rp .rp-it:hover,#rp .rp-it:focus-visible{transform:translateY(-3px);filter:brightness(1.06)}
+/* ===== HANARO ONE 기종 선택 화면 : 시안(1672×941) 기준 · u = 시안의 1px ===== */
+html #rp{--u:calc(min(100vw,177.7778vh) / 1672);--nh:max(40px,calc(var(--u)*64));background:#050a2a;overflow:hidden;color:#fff}
+#rp .nav,#rp .st,#rp .bm{font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif}
+#rp .sky{position:absolute;inset:0;pointer-events:none;overflow:hidden;background:radial-gradient(ellipse 62% 58% at 100% 0%,rgba(90,140,255,.55),rgba(30,60,200,0) 72%),radial-gradient(circle at 10% 35%,rgba(60,120,255,.4),transparent 48%),linear-gradient(180deg,#0a1448,#0b1c72 55%,#081052)}
+#rp .sky:before{content:"";position:absolute;right:-24%;top:-62%;width:62vw;height:62vw;border-radius:50%;background:radial-gradient(circle,rgba(8,16,90,.95) 58%,rgba(70,120,255,.95) 60.5%,rgba(40,80,230,.5) 64%,rgba(20,40,170,0) 78%)}
+#rp .sky:after{content:"";position:absolute;inset:0;background:radial-gradient(1.5px 1.5px at 41% 13%,#fff,transparent),radial-gradient(1.5px 1.5px at 56% 22%,#cfe0ff,transparent),radial-gradient(1px 1px at 33% 30%,#fff,transparent),radial-gradient(1.5px 1.5px at 70% 9%,#fff,transparent),radial-gradient(1px 1px at 47% 55%,#bcd2ff,transparent),radial-gradient(1.5px 1.5px at 90% 42%,#fff,transparent),radial-gradient(1px 1px at 62% 70%,#fff,transparent)}
+#rp .chr{position:absolute;left:0;top:var(--nh);bottom:0;width:74%;background:url(emuicons/bg2.webp) 0 100%/auto 116% no-repeat;-webkit-mask-image:linear-gradient(90deg,#000 58%,transparent 100%);mask-image:linear-gradient(90deg,#000 58%,transparent 100%);pointer-events:none}
+html #rp.cbg{background:#050a2a var(--rpbg) center/cover no-repeat}
+#rp.cbg .sky,#rp.cbg .chr{display:none}
+
+#rp .nav{position:absolute;left:0;right:0;top:0;height:var(--nh);z-index:6;display:flex;align-items:stretch;padding-left:calc(50% - var(--u)*836 + var(--u)*104);background:linear-gradient(180deg,#071040,#0a1a5c);border-bottom:1px solid rgba(110,140,255,.4);box-shadow:0 2px 14px rgba(0,10,80,.5)}
+#rp .nav .gp{display:flex;align-items:center;padding-right:calc(var(--u)*16)}
+#rp .nav .gp svg{height:calc(var(--u)*34);min-height:20px;width:auto;display:block}
+#rp .nav a{position:relative;display:flex;align-items:center;padding:0 calc(var(--u)*28);color:#fff;font-weight:600;font-size:max(13px,calc(var(--u)*23));text-decoration:none;white-space:nowrap}
+#rp .nav a:before{content:"";position:absolute;left:0;top:50%;width:1px;height:calc(var(--nh)*.3);margin-top:calc(var(--nh)*-.15);background:rgba(255,255,255,.6)}
+#rp .nav a:after{content:"";position:absolute;left:calc(var(--u)*28);right:calc(var(--u)*28);bottom:calc(var(--nh)*.07);height:max(2px,calc(var(--u)*4));border-radius:3px;background:linear-gradient(90deg,#5aa6ff,#8b7bff);opacity:0;transition:opacity .2s}
+#rp .nav a.on{font-weight:800}
+#rp .nav a.on:after,#rp .nav a:hover:after{opacity:1}
+
+#rp .st{position:absolute;left:50%;margin-left:calc(var(--u)*-836);width:calc(var(--u)*1672);height:calc(var(--u)*877);top:calc(var(--nh) + (100% - var(--nh) - var(--u)*877) / 2)}
+#rp .lg{position:absolute;left:calc(var(--u)*872);top:calc(var(--u)*28);margin:0;display:flex;align-items:center;gap:calc(var(--u)*16)}
+#rp .lg svg{width:calc(var(--u)*100);height:auto;display:block;filter:drop-shadow(0 calc(var(--u)*6) calc(var(--u)*8) rgba(0,0,40,.6))}
+#rp .lg b{font:italic 900 calc(var(--u)*88)/1 'Exo 2','Noto Sans KR',system-ui,sans-serif;letter-spacing:.005em;color:#fff;white-space:nowrap;text-shadow:0 0 calc(var(--u)*20) rgba(120,170,255,.95),0 calc(var(--u)*5) calc(var(--u)*8) rgba(10,20,130,.8)}
+#rp .sub{position:absolute;left:calc(var(--u)*1005);top:calc(var(--u)*114);width:calc(var(--u)*432);height:calc(var(--u)*54);display:flex;align-items:center;justify-content:center;border-radius:99px;border:max(2px,calc(var(--u)*3)) solid rgba(110,150,255,.9);background:linear-gradient(180deg,rgba(18,40,140,.92),rgba(8,20,90,.94));box-shadow:0 0 calc(var(--u)*18) rgba(70,120,255,.7),inset 0 0 calc(var(--u)*10) rgba(120,160,255,.35);font-weight:700;font-size:max(12px,calc(var(--u)*27));color:#fff;white-space:nowrap}
+#rp .pn{position:absolute;left:calc(var(--u)*560);top:calc(var(--u)*206);width:calc(var(--u)*1088);height:calc(var(--u)*542);border-radius:calc(var(--u)*34);background:linear-gradient(180deg,rgba(228,237,255,.82),rgba(205,218,254,.74));-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:max(2px,calc(var(--u)*3)) solid rgba(200,214,255,.95);box-shadow:0 0 calc(var(--u)*30) rgba(90,140,255,.65),inset 0 0 0 calc(var(--u)*3) rgba(255,255,255,.35)}
+#rp .sc{position:absolute;inset:0;overflow-y:auto;padding:calc(var(--u)*64) calc(var(--u)*29) calc(var(--u)*30) calc(var(--u)*28);border-radius:inherit;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+#rp .sc::-webkit-scrollbar{display:none}
+
+#rp .tab{display:inline-flex;align-items:center;justify-content:center;height:calc(var(--u)*41);padding:0 calc(var(--u)*30);border-radius:99px;color:#fff;font-weight:800;font-size:max(12px,calc(var(--u)*24));letter-spacing:.01em;white-space:nowrap;border:max(2px,calc(var(--u)*3)) solid rgba(200,220,255,.95);text-shadow:0 1px 2px rgba(0,0,60,.5);box-shadow:0 calc(var(--u)*5) calc(var(--u)*10) rgba(20,30,140,.45),inset 0 calc(var(--u)*2) 0 rgba(255,255,255,.35)}
+#rp .tab.t1{position:absolute;left:calc(var(--u)*585);top:calc(var(--u)*204);width:calc(var(--u)*265);height:calc(var(--u)*48);font-size:max(13px,calc(var(--u)*27));z-index:2;background:linear-gradient(180deg,#2d7cf6,#0a47b8)}
+#rp .tab.t2{width:calc(var(--u)*279);margin-top:0;background:linear-gradient(180deg,#8a4cf0,#5217b8)}
+#rp .tab.t3{margin-top:calc(var(--u)*70);background:linear-gradient(180deg,#5d7cf4,#2c34b8)}
+#rp .tab.t3~.tab.t3{margin-top:calc(var(--u)*30)}
+#rp .dv{height:calc(var(--u)*2);margin-top:calc(var(--u)*34);background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.75),rgba(255,255,255,0))}
+#rp .gr{display:grid;grid-template-columns:repeat(4,1fr);gap:calc(var(--u)*18) calc(var(--u)*20)}
+#rp .gr.g2{margin-top:calc(var(--u)*16)}
+#rp .tab+.gr{margin-top:calc(var(--u)*16)}
+#rp .rp-it{display:flex;align-items:center;justify-content:center;text-align:center;min-width:0;padding:0 calc(var(--u)*10);cursor:pointer;color:#14246e;height:calc(var(--u)*63);border-radius:calc(var(--u)*16);border:max(2px,calc(var(--u)*3)) solid #8aa3f2;background:linear-gradient(180deg,#fdfeff 0%,#e6ecfd 60%,#d3defa 100%);box-shadow:0 calc(var(--u)*5) calc(var(--u)*8) rgba(40,60,170,.35),inset 0 calc(var(--u)*2) 0 #fff;font-weight:800;font-size:max(12px,calc(var(--u)*25));line-height:1.1;transition:transform .15s,filter .2s}
+#rp .gr.g2 .rp-it{height:calc(var(--u)*56);font-size:max(12px,calc(var(--u)*23))}
+#rp#rp .rp-it .rp-nm{background:none;color:inherit;text-shadow:none;padding:0;font:inherit;letter-spacing:0;border-radius:0;max-width:100%;word-break:keep-all;-webkit-text-stroke:0}
+#rp .rp-it:hover,#rp .rp-it:focus-visible{transform:translateY(calc(var(--u)*-3));filter:brightness(1.05);outline:none}
 #rp .rp-it:active{transform:scale(.97)}
-#rp .rp-it.img img{display:block;width:100%;height:auto;filter:drop-shadow(0 4px 8px rgba(60,120,200,.25))}
-#rp .rp-it:not(.img){aspect-ratio:600/410;justify-content:center;gap:0;border:max(2px,calc(var(--u)*3)) solid #77abf0;border-radius:calc(var(--u)*30);background:linear-gradient(160deg,#f1f9ff,#cfe5fc);padding:calc(var(--u)*8)}
-#rp .rp-it:not(.img) .rp-box,#rp .rp-it:not(.img):hover .rp-box{width:auto;height:58%;aspect-ratio:1;border:0;background:none;box-shadow:none;transform:none;-webkit-backdrop-filter:none;backdrop-filter:none}
-#rp .rp-it:not(.img) .rp-box img,#rp .rp-it:not(.img) .rp-box svg{width:100%;height:100%}
-#rp .rp-it:not(.img) .rp-nm{color:#1b3fb8;background:none;text-shadow:0 0 3px #fff,0 0 3px #fff;font-size:max(11px,calc(var(--u)*21));font-weight:700;padding:0}
+#rp .rp-ft{margin-top:calc(var(--u)*28);text-align:center;color:#2b3f8f;text-shadow:none;font-size:max(10px,calc(var(--u)*14))}
+
+#rp .bm{position:absolute;left:calc(var(--u)*690);top:calc(var(--u)*776);width:calc(var(--u)*930);height:calc(var(--u)*78);display:flex;align-items:center;justify-content:center;gap:calc(var(--u)*22);border-radius:calc(var(--u)*30);background:linear-gradient(180deg,rgba(24,44,150,.74),rgba(10,22,100,.8));border:max(2px,calc(var(--u)*3)) solid rgba(110,140,255,.55);box-shadow:0 0 calc(var(--u)*24) rgba(60,100,255,.5)}
+#rp .bm button{height:calc(var(--u)*54);border-radius:calc(var(--u)*22);border:max(2px,calc(var(--u)*2.5)) solid rgba(160,180,255,.85);background:linear-gradient(180deg,#6c7df5,#3a37c8);color:#fff;font-weight:800;font-size:max(12px,calc(var(--u)*25));display:flex;align-items:center;justify-content:center;gap:calc(var(--u)*10);cursor:pointer;padding:0;box-shadow:0 calc(var(--u)*4) calc(var(--u)*8) rgba(10,10,90,.5),inset 0 calc(var(--u)*2) 0 rgba(255,255,255,.35);transition:transform .15s,filter .2s}
+#rp .bm button svg{width:calc(var(--u)*34);height:calc(var(--u)*34);min-width:16px;min-height:16px;flex:none}
+#rp .bm button:hover{filter:brightness(1.1);transform:translateY(calc(var(--u)*-2))}
+#rp .bm button:active{transform:scale(.97)}
+#rp .bm .b1{width:calc(var(--u)*145);background:linear-gradient(180deg,#2c63e0,#123fa8)}
+#rp .bm .b2{width:calc(var(--u)*170)}#rp .bm .b3{width:calc(var(--u)*171)}#rp .bm .b4{width:calc(var(--u)*155)}#rp .bm .b5{width:calc(var(--u)*172)}
+
+/* 팝업 안(즐겨찾기 · 설정) */
+#rpm .rp-set{display:grid;gap:10px}
+#rpm .rp-set button,#rpm .rp-fav button{border:2px solid #8aa3f2;border-radius:14px;background:linear-gradient(180deg,#fdfeff,#dfe7fb);color:#14246e;font:800 14px 'Noto Sans KR',system-ui,sans-serif;padding:11px 14px;cursor:pointer}
+#rpm .rp-fav{display:flex;flex-wrap:wrap;gap:8px}
+#rpm .rp-fav button.cur{border-color:#e0a010;background:linear-gradient(180deg,#fff8dc,#ffe8a0)}
+
+/* 태블릿 세로 · 휴대폰 : 위에서 아래로 쌓기 */
 @media not all and (min-aspect-ratio:13/10){
- html #rp{--rpdef:url(emuicons/bg2.webp);background-position:22% center;overflow-y:auto}
- #rp .st{position:static;width:auto;height:auto;transform:none;background:none;max-width:780px;margin:0 auto;padding:10px 12px 36px;display:flex;flex-direction:column;gap:12px}
- #rp .ttl2{position:static;width:auto;text-align:center;padding:4px 0 2px}
- #rp .ttl2 .t1{font-size:clamp(26px,8vw,40px);-webkit-text-stroke:7px #2c6fd8}
- #rp .ttl2 .t2{font-size:clamp(12px,3.6vw,15px);padding:6px 20px;margin-top:8px}
- #rp .bk{position:static;width:auto;height:auto;align-self:flex-start;border:1px solid #fff;background:rgba(255,255,255,.6);color:#1f4e84;font:600 14px 'Fredoka','Noto Sans KR',sans-serif;padding:8px 16px;border-radius:99px}
- #rp .bk span{display:inline}
- #rp .tb{position:static;width:auto;flex-wrap:wrap;justify-content:flex-start;gap:6px}
- #rp .tb .rp-nav{font-size:12.5px;padding:7px 10px}
- #rp .pn{position:static;width:auto;height:auto;border-radius:22px;padding:10px;border:2px solid #fff}
- #rp .sc{position:static;overflow:visible;padding:0}
- #rp .stt{display:none}
- #rp .rp-grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
- #rp .rp-it:not(.img){border-radius:18px}
- #rp .rp-it:not(.img) .rp-nm{font-size:13px}
- #rp .sc .rp-sec{font-size:13px}
+ html #rp{--nh:46px;overflow-y:auto;overflow-x:hidden}
+ #rp .sky,#rp .chr{position:fixed}
+ #rp .chr{top:46px;bottom:auto;left:0;right:0;width:auto;height:58vh;background-size:auto 100%;background-position:14% 0;-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent);mask-image:linear-gradient(180deg,#000 55%,transparent)}
+ #rp .nav{position:sticky;padding-left:10px;overflow-x:auto;scrollbar-width:none}
+ #rp .nav::-webkit-scrollbar{display:none}
+ #rp .nav .gp svg{height:26px}
+ #rp .nav a{padding:0 12px;font-size:14px;flex:none}
+ #rp .nav a:after{left:12px;right:12px}
+ #rp .st{position:relative;left:auto;margin:0 auto;width:auto;max-width:900px;height:auto;top:auto;padding:14px 12px calc(88px + env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:center}
+ #rp .lg{position:static;gap:10px}
+ #rp .lg svg{width:clamp(46px,11vw,70px)}
+ #rp .lg b{font-size:clamp(30px,9vw,60px)}
+ #rp .sub{position:static;width:auto;height:auto;padding:8px 22px;font-size:clamp(13px,3.8vw,18px);margin-top:10px;border-width:2px}
+ #rp .tab.t1{position:relative;left:auto;top:auto;width:auto;height:36px;padding:0 22px;font-size:15px;align-self:flex-start;margin:min(36vh,52vw) 0 -18px 16px;border-width:2px}
+ #rp .pn{position:relative;left:auto;top:auto;width:100%;height:auto;border-radius:22px;border-width:2px}
+ #rp .sc{position:static;overflow:visible;padding:34px 12px 18px}
+ #rp .gr{grid-template-columns:repeat(auto-fill,minmax(138px,1fr));gap:10px}
+ #rp .rp-it,#rp .gr.g2 .rp-it{height:auto;min-height:52px;padding:8px;font-size:15px;border-radius:14px;border-width:2px}
+ #rp .tab.t2,#rp .tab.t3{height:34px;width:auto;font-size:14px;padding:0 20px;border-width:2px}
+ #rp .tab.t2{margin-top:0}#rp .tab.t3{margin-top:26px}#rp .tab.t3~.tab.t3{margin-top:26px}
+ #rp .dv{margin-top:20px;height:2px}
+ #rp .tab+.gr,#rp .gr.g2{margin-top:12px}
+ #rp .rp-ft{font-size:11px;margin-top:20px}
+ #rp .bm{position:fixed;left:8px;right:8px;bottom:max(8px,env(safe-area-inset-bottom));top:auto;width:auto;height:auto;padding:6px;gap:6px;border-radius:20px;border-width:2px;z-index:7}
+ #rp .bm button,#rp .bm .b1,#rp .bm .b2,#rp .bm .b3,#rp .bm .b4,#rp .bm .b5{flex:1;width:auto;height:50px;flex-direction:column;gap:2px;font-size:11.5px;border-radius:14px;border-width:2px;min-width:0}
+ #rp .bm button svg{width:22px;height:22px}
 }
 </style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@1,800;1,900&family=Noto+Sans+KR:wght@500;700;800;900&display=swap">
 <link rel="stylesheet" href="cutegame.css?v=1">
 <style id="dropskin">
 /* ===== 게임 파일 불러오기 화면 : 겨울밤 게임방 배경 + 수정 구슬 버튼 ===== */
@@ -428,23 +465,35 @@ html #rp{--u:calc(min(100vw,177.7778vh) / 1672);--rpdef:url(emuicons/bg2.webp);b
 </head>
 <body>
 <div id="rp">
+ <div class="sky" aria-hidden="true"></div>
+ <div class="chr" aria-hidden="true"></div>
+ <nav class="nav" aria-label="주 메뉴">
+  <span class="gp"><svg viewBox="0 0 100 70" aria-hidden="true"><path d="M27 10C19 10 13 14 11 22L3 52c-2 9 4 16 13 14 6-1 10-6 14-11 2-3 4-4 8-4h24c4 0 6 1 8 4 4 5 8 10 14 11 9 2 15-5 13-14l-8-30c-2-8-8-12-16-12z" fill="#fff"/><path d="M30 24v14M23 31h14" stroke="#0a1a5c" stroke-width="5" stroke-linecap="round"/><circle cx="71" cy="25" r="3.6" fill="#0a1a5c"/><circle cx="78" cy="32" r="3.6" fill="#0a1a5c"/><circle cx="64" cy="32" r="3.6" fill="#0a1a5c"/><circle cx="71" cy="39" r="3.6" fill="#0a1a5c"/></svg></span>
+  <a href="index.html">홈페이지 소개</a>
+  <a href="emulator.html" class="on" aria-current="page">웹에뮬레이터</a>
+  <a href="index.html#download">다운로드</a>
+  <a href="index.html#info">정보</a>
+ </nav>
  <div class="st">
-  <div class="ttl2"><span class="t1"><i>🎮</i>게임 에뮬레이터 선택</span><span class="t2">원하는 게임기를 선택해주세요!</span></div>
-  <button type="button" class="bk" id="rVer" aria-label="뒤로가기"><span>‹ 뒤로가기</span></button>
-  <div class="tb">
-   <button type="button" class="rp-nav" id="rNotice">공지사항</button>
-   <button type="button" class="rp-nav" id="rGuide">안내</button>
-   <button type="button" class="rp-nav js-cache" id="rCache">캐쉬지우기</button>
-   <button type="button" class="rp-nav" id="rBg">배경선택</button>
-   <button type="button" class="rp-nav" id="rIcon">아이콘선택</button>
-  </div>
+  <h1 class="lg"><svg viewBox="0 0 100 70" aria-hidden="true"><defs><linearGradient id="gpg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#52525e"/><stop offset="1" stop-color="#0f0f13"/></linearGradient></defs><path d="M27 10C19 10 13 14 11 22L3 52c-2 9 4 16 13 14 6-1 10-6 14-11 2-3 4-4 8-4h24c4 0 6 1 8 4 4 5 8 10 14 11 9 2 15-5 13-14l-8-30c-2-8-8-12-16-12z" fill="url(#gpg)" stroke="#e9edff" stroke-width="2.4" stroke-linejoin="round"/><path d="M30 22v16M22 30h16" stroke="#cfd8ff" stroke-width="5" stroke-linecap="round"/><circle cx="66" cy="42" r="6" fill="#26262e" stroke="#7b7f95" stroke-width="1.5"/><circle cx="72" cy="22" r="3.6" fill="#ffd23f"/><circle cx="79" cy="29" r="3.6" fill="#ff4d5e"/><circle cx="65" cy="29" r="3.6" fill="#3da5ff"/><circle cx="72" cy="36" r="3.6" fill="#3fd06a"/></svg><b>HANARO ONE</b></h1>
+  <div class="sub">원하는 게임기를 선택해주세요!</div>
+  <div class="tab t1">GAME CONSOLES</div>
   <div class="pn"><div class="sc">
-   <div class="rp-sec">GAME CONSOLES</div><div class="rp-grid" id="rpC"></div>
-   <div class="rp-sec">PC · DOS · WINDOWS</div><div class="rp-grid" id="rpP"></div>
-   <div class="rp-sec">TOOLS</div><div class="rp-grid" id="rpT"></div>
+   <div class="gr g1" id="rpC"></div>
+   <div class="dv"></div>
+   <div class="tab t2">PC / DOS / WINDOWS</div>
+   <div class="gr g2" id="rpP"></div>
+   <div class="tab t3" id="rpMt">MORE CONSOLES</div><div class="gr g1" id="rpM"></div>
+   <div class="tab t3" id="rpTt">TOOLS</div><div class="gr g2" id="rpT"></div>
    <div class="rp-ft">ROM 파일은 본인이 합법적으로 소유한 게임만 사용하세요 · EmulatorJS · v86</div>
   </div></div>
-  <i class="stt s1"></i><i class="stt s2"></i><i class="stt s3"></i><i class="stt s4"></i>
+  <div class="bm" role="menubar" aria-label="하단 메뉴">
+   <button type="button" class="b1" id="bmHome"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3.5L2.5 16H7v11.5h6.5V20h5v7.5H25V16h4.5z" fill="#fff"/><rect x="14" y="19" width="4" height="8.5" fill="#ff9d3c"/></svg><span>홈</span></button>
+   <button type="button" class="b2" id="bmFind"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="13" cy="13" r="8.5" fill="#bfe0ff" stroke="#fff" stroke-width="3"/><path d="M20 20l8 8" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/></svg><span>게임찾기</span></button>
+   <button type="button" class="b3" id="bmFav"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3l3.8 8.4 9.2 1-6.9 6.1 2 9L16 22.8 7.9 27.5l2-9L3 12.4l9.2-1z" fill="#ffcf33" stroke="#ff9f1c" stroke-width="1.6" stroke-linejoin="round"/></svg><span>즐겨찾기</span></button>
+   <button type="button" class="b4" id="bmSet"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="10" fill="none" stroke="#9bcbff" stroke-width="5" stroke-dasharray="4.3 3.7"/><circle cx="16" cy="16" r="8.5" fill="#9bcbff"/><circle cx="16" cy="16" r="3.8" fill="#3a37c8"/></svg><span>설정</span></button>
+   <button type="button" class="b5" id="bmNot"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="#4aa8ff" stroke="#fff" stroke-width="2.4"/><circle cx="16" cy="9.5" r="2.2" fill="#fff"/><rect x="14" y="13.5" width="4" height="10" rx="1.6" fill="#fff"/></svg><span>공지사항</span></button>
+  </div>
  </div>
 </div>
 <div id="rpm" role="dialog" aria-modal="true"><div class="m"><div class="mh"><span id="rpmT"></span><button type="button" id="rpmX">닫기</button></div><div class="mb" id="rpmB"></div></div></div>
@@ -1643,9 +1692,8 @@ addEventListener('keydown',e=>{if(e.key==='Escape')winClose()});
  var IMGT={'atari2600':'emuicons/atari2600.webp','nes':'emuicons/nes.webp','sms':'emuicons/sms.webp','pce':'emuicons/pce.webp','md':'emuicons/md.webp','gb':'emuicons/gb.webp','lynx':'emuicons/lynx.webp','snes':'emuicons/snes.webp','gg':'emuicons/gg.webp','segacd':'emuicons/segacd.webp','3do':'emuicons/3do.webp','jaguar':'emuicons/jaguar.webp','psx':'emuicons/psx.webp','saturn':'emuicons/saturn.webp','s32x':'emuicons/s32x.webp','vb':'emuicons/vb.webp','n64':'emuicons/n64.webp','ngp':'emuicons/ngp.webp','gbc':'emuicons/gbc.webp','dc':'emuicons/dc.webp','ps2':'emuicons/ps2.webp','gba':'emuicons/gba.webp','gc':'emuicons/gc.webp','mamegame':'emuicons/mamegame.webp','nds':'emuicons/nds.webp','wii':'emuicons/wii.webp'};
 var mode=ls.get('rpIcon','color');
 
- function tile(kind,id,name,inner){
-  if(kind==='c'&&mode==='color'&&IMGT[id])return '<button type="button" class="rp-it img" data-k="c" data-id="'+id+'" title="'+esc(name)+'"><img src="'+IMGT[id]+'" alt="'+esc(name)+'" draggable="false"></button>';
-  return '<button type="button" class="rp-it" data-k="'+kind+'" data-id="'+id+'" title="'+esc(name)+'"><span class="rp-box">'+inner+'</span><span class="rp-nm">'+esc(name)+'</span></button>';
+ function tile(kind,id,name){
+  return '<button type="button" class="rp-it" data-k="'+kind+'" data-id="'+id+'" title="'+esc(name)+'"><span class="rp-nm">'+esc(name)+'</span></button>';
  }
  function cInner(c){
   if(mode==='color'&&typeof icon==='function'){try{return icon(c)}catch(_){}}
@@ -1662,10 +1710,19 @@ var mode=ls.get('rpIcon','color');
   if(mode==='color'&&SKY[e.id])return '<img src="'+SKY[e.id]+'" alt="'+esc(e.n)+'" draggable="false">';
   return '<svg viewBox="0 0 64 64" aria-hidden="true">'+(T_LINE[e.id]||'<rect x="14" y="14" width="36" height="36" rx="4"/>')+'</svg>';
  }
+ var MAIN=['atari2600','nes','sms','pce','md','gb','lynx','snes','gg','segacd','3do','jaguar'];
  function render(){
-  $('#rpC').innerHTML=C.map(function(c){return tile('c',c.id,c.n+(c.soon?' (준비중)':''),cInner(c))}).join('');
-  $('#rpP').innerHTML=P.map(function(p){return tile('p',p.id,p.n,pInner(p))}).join('');
-  $('#rpT').innerHTML=ETC.filter(function(e){return e.href}).map(function(e){return tile('e',e.id,e.n,tInner(e))}).join('');
+  var main=MAIN.map(function(id){return C.find(function(c){return c.id===id})}).filter(Boolean);
+  var rest=C.filter(function(c){return MAIN.indexOf(c.id)<0});
+  var tools=ETC.filter(function(e){return e.href});
+  var nm=function(c){return c.n+(c.soon?' (준비중)':'')};
+  $('#rpC').innerHTML=main.map(function(c){return tile('c',c.id,nm(c))}).join('');
+  $('#rpM').innerHTML=rest.map(function(c){return tile('c',c.id,nm(c))}).join('');
+  $('#rpP').innerHTML=P.map(function(p){return tile('p',p.id,p.n)}).join('');
+  $('#rpT').innerHTML=tools.map(function(e){return tile('e',e.id,e.n)}).join('');
+  [['#rpMt','#rpM',rest.length],['#rpTt','#rpT',tools.length]].forEach(function(x){
+   var on=x[2]>0;$(x[0]).style.display=on?'':'none';$(x[1]).style.display=on?'':'none';
+  });
  }
  /* 클릭 → 기존 에뮬레이터 기능으로 연결 */
  $('#rp').addEventListener('click',function(ev){
@@ -1681,7 +1738,7 @@ var mode=ls.get('rpIcon','color');
  /* 예전 기본 배경을 그대로 쓰던 사람은 새 기본 배경으로 한 번만 옮겨 줍니다 (다른 배경을 직접 고른 사람은 그대로 유지) */
  try{if(ls.get('rpBgMig3','')!=='1'){if(ls.get('rpBg2','')==='emuwall/retrogamingwallpaper.jpg')localStorage.removeItem('rpBg2');localStorage.setItem('rpBgMig3','1')}}catch(_){}
  /* 기본 배경이면 CSS(--rpdef)가 PC용/휴대폰용을 알아서 고르게 하고, 그 외 배경만 직접 지정 */
- function setBg(u){var r=$('#rp');if(u===BG_DEFAULT)r.style.removeProperty('--rpbg');else r.style.setProperty('--rpbg','url("'+u+'")')}
+ function setBg(u){var r=$('#rp');if(u===BG_DEFAULT){r.style.removeProperty('--rpbg');r.classList.remove('cbg')}else{r.style.setProperty('--rpbg','url("'+u+'")');r.classList.add('cbg')}}
  setBg(ls.get('rpBg2',BG_DEFAULT));
 
  /* 팝업 */
@@ -1692,36 +1749,56 @@ var mode=ls.get('rpIcon','color');
  pop.addEventListener('click',function(e){if(e.target===pop)close()});
  addEventListener('keydown',function(e){if(e.key==='Escape')close()});
 
- /* ‹ 왼쪽: 공지사항 · 안내 · 버전선택 */
+ /* 하단 메뉴 : 공지사항 · 안내 · 설정(배경 · 캐쉬지우기) · 즐겨찾기 */
  var NOTICE=[ /* 공지 내용은 여기 배열만 고치면 됩니다 */
-  'Retro PC Web Emulator 의 홈 화면 디자인이 새롭게 바뀌었어요.',
-  '게임기·PC 아이콘을 누르면 기존과 똑같이 해당 에뮬레이터가 열립니다.',
-  '화면 오른쪽 위 [배경선택] · [아이콘선택] 에서 분위기를 바꿀 수 있어요.'
+  'HANARO ONE 웹에뮬레이터 화면이 새롭게 바뀌었어요.',
+  '게임기 · PC 버튼을 누르면 기존과 똑같이 해당 에뮬레이터가 열립니다.',
+  '아래 [설정] 에서 배경선택 · 안내 · 캐쉬지우기를 이용할 수 있어요.'
  ];
- $('#rNotice').onclick=function(){open('공지사항','<ul>'+NOTICE.map(function(t){return'<li>'+esc(t)+'</li>'}).join('')+'</ul>')};
- $('#rGuide').onclick=function(){open('안내','<p>① 원하는 기종 아이콘을 누르세요.</p><p>② 게임 ROM 파일(.zip 포함)을 불러오거나 화면에 끌어다 놓으면 실행됩니다.</p><p>③ 윈도우 · DOS 는 PC 에뮬레이터(v86)로 실행됩니다.</p><p>ROM 파일은 본인이 합법적으로 소유한 게임만 사용하세요. 이 사이트는 게임 파일을 제공하지 않습니다. (EmulatorJS · v86)</p>')};
- $('#rVer').onclick=function(){location.href='index.html?select=1'};
-
- /* › 오른쪽: 캐쉬지우기(기존 js-cache 기능) · 배경선택 · 아이콘선택 */
- var BGS=[['emuwall/bg13.jpg','emuwall/th_bg13.jpg'],['emuwall/christmas_pc.jpg','emuwall/th_christmas.jpg'],['emuwall/retrogamingwallpaper.jpg','emuwall/retrogamingwallpaper.jpg']];
+ function showNotice(){open('공지사항','<ul>'+NOTICE.map(function(t){return'<li>'+esc(t)+'</li>'}).join('')+'</ul>')}
+ function showGuide(){open('안내','<p>① 원하는 기종 버튼을 누르세요.</p><p>② 게임 ROM 파일(.zip 포함)을 불러오거나 화면에 끌어다 놓으면 실행됩니다.</p><p>③ 윈도우 · DOS 는 PC 에뮬레이터(v86)로 실행됩니다.</p><p>ROM 파일은 본인이 합법적으로 소유한 게임만 사용하세요. 이 사이트는 게임 파일을 제공하지 않습니다. (EmulatorJS · v86)</p>')}
+ var BGS=[['emuwall/bg13.jpg','emuicons/bg2.webp'],['emuwall/christmas_pc.jpg','emuwall/th_christmas.jpg'],['emuwall/retrogamingwallpaper.jpg','emuwall/retrogamingwallpaper.jpg']];
  for(var i=1;i<=30;i++){if(i===8||i===9)continue;var n=('0'+i).slice(-2);BGS.push(['pcwall/gooroom_bg_'+n+'.jpg','pcwall/t/gooroom_bg_'+n+'.jpg'])}
  for(var j=1;j<=6;j++)BGS.push(['pcwall/gooroom_theme_bg_'+j+'.jpg','pcwall/t/gooroom_theme_bg_'+j+'.jpg']);
  for(var s=1;s<=14;s++){var m=('0'+s).slice(-2);BGS.push(['skywall/sky'+m+'.jpg','skywall/t/sky'+m+'.jpg'])}
- $('#rBg').onclick=function(){
+ function showBg(){
   var cur=ls.get('rpBg2',BG_DEFAULT);
-  open('배경선택','<div class="rp-bgs">'+BGS.map(function(b){return'<button type="button" data-u="'+b[0]+'" class="'+(b[0]===cur?'cur':'')+'"><img src="'+b[1]+'" loading="lazy" alt=""></button>'}).join('')+'</div>');
- };
+  open('배경선택','<div class="rp-bgs">'+BGS.map(function(b){return'<button type="button" data-u="'+b[0]+'" class="'+(b[0]===cur?'cur':'')+'"><img src="'+b[1]+'" loading="lazy" alt=""></button>'}).join('')+'</div><p class="rp-sub">첫 번째 그림이 기본(HANARO ONE) 화면이에요.</p>');
+ }
+ function showSet(){
+  open('설정','<div class="rp-set"><button type="button" data-act="bg">배경선택</button><button type="button" data-act="guide">안내</button><button type="button" class="js-cache">캐쉬지우기</button><button type="button" data-act="ver">버전선택 화면으로</button></div><p class="rp-sub">배경은 선택하면 바로 적용되고 다음 접속 때도 유지돼요.</p>');
+ }
+ /* 즐겨찾기 (이 기기에 저장) */
+ function favGet(){try{var a=JSON.parse(ls.get('rpFav','[]'));return Array.isArray(a)?a:[]}catch(_){return[]}}
+ function favKey(x){return x.k+':'+x.id}
+ function allIt(){return C.map(function(c){return{k:'c',id:c.id,n:c.n}}).concat(P.map(function(p){return{k:'p',id:p.id,n:p.n}}))}
+ function showFav(){
+  var f=favGet(),all=allIt();
+  var on=all.filter(function(x){return f.indexOf(favKey(x))>=0});
+  var h='<p class="rp-sub">즐겨찾기한 기종</p>';
+  h+=on.length?'<div class="rp-fav">'+on.map(function(x){return'<button type="button" data-fl="'+favKey(x)+'">'+esc(x.n)+'</button>'}).join('')+'</div>':'<p>아직 없어요. 아래에서 ☆ 를 눌러 추가하세요.</p>';
+  h+='<p class="rp-sub">☆ 를 눌러 추가 · 해제</p><div class="rp-fav">'+all.map(function(x){var o=f.indexOf(favKey(x))>=0;return'<button type="button" data-fav="'+favKey(x)+'" class="'+(o?'cur':'')+'">'+(o?'★ ':'☆ ')+esc(x.n)+'</button>'}).join('')+'</div>';
+  open('즐겨찾기',h);
+ }
+ function launch(k,id){
+  if(k==='c')openEmu(C.find(function(x){return x.id===id}));
+  else if(k==='p')openPc(P.find(function(x){return x.id===id}));
+ }
  $('#rpmB').addEventListener('click',function(e){
   var b=e.target.closest('button');if(!b)return;
-  if(b.dataset.u){ls.set('rpBg2',b.dataset.u);setBg(b.dataset.u);$('#rpmB').querySelectorAll('.rp-bgs button').forEach(function(x){x.classList.toggle('cur',x===b)})}
-  if(b.dataset.ic){mode=b.dataset.ic;ls.set('rpIcon',mode);render();$('#rpmB').querySelectorAll('.rp-ics button').forEach(function(x){x.classList.toggle('cur',x===b)})}
+  var d=b.dataset;
+  if(d.u){ls.set('rpBg2',d.u);setBg(d.u);$('#rpmB').querySelectorAll('.rp-bgs button').forEach(function(x){x.classList.toggle('cur',x===b)})}
+  else if(d.act==='bg')showBg();
+  else if(d.act==='guide')showGuide();
+  else if(d.act==='ver')location.href='select.html?select=1';
+  else if(d.fav){var f=favGet(),i=f.indexOf(d.fav);if(i>=0)f.splice(i,1);else f.push(d.fav);ls.set('rpFav',JSON.stringify(f));showFav()}
+  else if(d.fl){var q=d.fl.split(':');close();launch(q[0],q[1])}
  });
- $('#rIcon').onclick=function(){
-  open('아이콘선택','<div class="rp-ics">'
-   +'<button type="button" data-ic="line" class="'+(mode==='line'?'cur':'')+'"><svg viewBox="0 0 64 64">'+L.nes+'</svg>단선 라인</button>'
-   +'<button type="button" data-ic="color" class="'+(mode==='color'?'cur':'')+'"><img src="icons/nes.png" alt="">기존 컬러 아이콘 (기본)</button></div>'
-   +'<p class="rp-sub">선택하면 바로 적용되고 다음 접속 때도 유지돼요.</p>');
- };
+ $('#bmHome').onclick=function(){location.href='index.html'};
+ $('#bmFind').onclick=function(){location.href='search.html'};
+ $('#bmFav').onclick=showFav;
+ $('#bmSet').onclick=showSet;
+ $('#bmNot').onclick=showNotice;
 
  render();
  if(typeof ICONS_READY!=='undefined')ICONS_READY.then(function(){if(mode==='color')render()});
