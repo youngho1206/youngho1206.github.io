@@ -350,7 +350,15 @@ body:has(#emu.show) #topnav,body:has(#pc.show) #topnav{display:none}
 <input type="file" id="gsvIn" hidden accept=".gsv,.GSV,.state">
 
 <script src="savebridge.js?v=1"></script>
-<script src="emudata.js?v=mg1"></script>
+<script src="emudata.js?v=mg3"></script>
+<script>
+/* 휴대폰 웹에서 원활하게 돌리기 어려운 기종은 목록에서 뺍니다. */
+(function(){
+ var ios=/iPhone|iPod|iPad/.test(navigator.userAgent),no=['saturn','3do','jaguar'];
+ if(ios)no.push('win98');
+ [C,P].forEach(function(a){for(var i=a.length-1;i>=0;i--)if(no.indexOf(a[i].id)>=0)a.splice(i,1)});
+})();
+</script>
 <script src="mamegame.js?v=1"></script>
 <script src="loadgame.js?v=2"></script>
 <script>

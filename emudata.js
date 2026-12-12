@@ -20,13 +20,9 @@ const C=[
  {id:'n64',n:'Nintendo 64',fn:'NINTENDO64',core:'n64',y:1996,a:'#22c55e',b:'#063b19',g:'n64',l:'N64',x:'.z64 .n64 .v64 .zip'},
  {id:'ngp',n:'Neo Geo Pocket',fn:'NGPOCKET',core:'ngp',y:1998,a:'#ff5a5a',b:'#4a0a0a',g:'hand',l:'NGP',x:'.ngp .ngc .zip'},
  {id:'gbc',n:'Game Boy Color',fn:'GAMEBOYCOLOR',core:'gb',y:1998,a:'#1fd1c0',b:'#0a4a45',g:'hand',l:'GBC',x:'.gbc .zip'},
- {id:'dc',n:'Dreamcast',fn:'DREAMCAST',core:'dreamcast',y:1998,a:'#ff8a2a',b:'#5a2400',g:'pad',l:'DC',x:'.cdi .gdi .chd',soon:1,why:'드림캐스트는 이 사이트의 에뮬레이터 엔진(EmulatorJS)에 코어가 없어 아직 웹에서 실행할 수 없습니다. 지원되는 코어가 생기면 바로 연결할 수 있게 자리만 만들어 두었어요.'},
- {id:'ps2',n:'PlayStation 2',fn:'PLAYSTATION2',core:'ps2',y:2000,a:'#3b6be0',b:'#08142e',g:'pad',l:'PS2',x:'.iso .bin .chd',soon:1,why:'PS2 는 웹 브라우저용 에뮬레이터 코어가 아직 없어 실행할 수 없습니다. (PC·안드로이드 전용 에뮬레이터 사용을 권장)'},
  {id:'gba',n:'Game Boy Advance',fn:'GBA',core:'gba',y:2001,a:'#7478ff',b:'#1b1a63',g:'land',l:'GBA',x:'.gba .zip'},
- {id:'gc',n:'GameCube',fn:'GAMECUBE',core:'gc',y:2001,a:'#7a5cf0',b:'#1a1040',g:'pad',l:'GC',x:'.iso .gcm .rvz',soon:1,why:'게임큐브는 웹 브라우저용 에뮬레이터 코어가 아직 없어 실행할 수 없습니다. (PC·안드로이드 전용 Dolphin 사용을 권장)'},
  {id:'mamegame',n:'마메게임',fn:'MAMEGAME',core:'fbneo',alt:['mame2003_plus'],y:2003,a:'#ff7a1a',b:'#5a2400',g:'stick',l:'MAME',x:'.zip .7z'},
- {id:'nds',n:'Nintendo DS',fn:'NINTENDODS',core:'desmume2015',alt:['melonds','desmume'],y:2004,a:'#aab6c8',b:'#26324a',g:'ds',l:'NDS',x:'.nds .zip'},
- {id:'wii',n:'Wii',fn:'WII',core:'wii',y:2006,a:'#38bdf8',b:'#0a2c44',g:'pad',l:'Wii',x:'.iso .wbfs .rvz',soon:1,why:'Wii 는 웹 브라우저용 에뮬레이터 코어가 아직 없어 실행할 수 없습니다. (PC·안드로이드 전용 Dolphin 사용을 권장)'}
+ {id:'nds',n:'Nintendo DS',fn:'NINTENDODS',core:'desmume2015',alt:['melonds','desmume'],y:2004,a:'#aab6c8',b:'#26324a',g:'ds',l:'NDS',x:'.nds .zip'}
 ];
 const era=y=>y<1990?'1980년대':y<2000?'1990년대':'2000년대';
 

@@ -522,7 +522,18 @@ html #rp{--u:calc(min(100vw,177.7778vh) / 1672);--rpdef:url(emuicons/bg2.webp);b
 <input type="file" id="gsvIn" hidden accept=".gsv,.GSV,.state">
 
 
-<script src="emudata.js?v=mg2"></script>
+<script src="emudata.js?v=mg3"></script>
+<script>
+/* PC 화면 전용 추가 기종 */
+[
+ {id:'atari7800',n:'Atari 7800',fn:'ATARI7800',core:'atari7800',y:1986,a:'#b5651d',b:'#111522',g:'pad',l:'7800',x:'.a78 .zip'},
+ {id:'coleco',n:'ColecoVision',fn:'COLECO',core:'coleco',y:1982,a:'#444b6e',b:'#111522',g:'pad',l:'CV',x:'.col .zip',bios:['colecovision.rom'],hint:'바이오스: BIOS 폴더에 colecovision.rom 을 올려 두세요.'},
+ {id:'c64',n:'Commodore 64',fn:'C64',core:'vice_x64sc',y:1982,a:'#8c7b5a',b:'#111522',g:'pad',l:'C64',x:'.d64 .t64 .prg .crt .zip'},
+ {id:'doom',n:'DOOM',fn:'DOOM',core:'prboom',y:1993,a:'#8a1f1f',b:'#111522',g:'pad',l:'DOOM',x:'.wad .zip'},
+ {id:'ws',n:'WonderSwan',fn:'WS',core:'ws',y:1999,a:'#2f7f8f',b:'#111522',g:'pad',l:'WS',x:'.ws .wsc .zip'}
+].forEach(function(c){C.push(c);IMG[c.id]=c.id});
+C.sort(function(a,b){return a.y-b.y});
+</script>
 <script src="mamegame.js?v=1"></script>
 <script src="loadgame.js?v=2"></script>
 <script>
