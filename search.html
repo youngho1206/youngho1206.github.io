@@ -97,6 +97,18 @@ main{max-width:560px;margin:0 auto;padding:6px 16px 40px}
 
 <script src="emudata.js?v=mg3"></script>
 <script>
+/* 검색 후 돌아갈 화면: 방금 쓰던 목록 화면, 없으면 기기에 맞게 */
+var LIST_PAGE=(function(){
+ var p='';try{p=sessionStorage.getItem('listPage')}catch(e){}
+ if(p!=='classic.html'&&p!=='emulator.html')p=/Android.*Mobile|iPhone|iPod/.test(navigator.userAgent)?'classic.html':'emulator.html';
+ return p;
+})();
+if(LIST_PAGE==='classic.html'){
+ var no=['saturn','3do','jaguar'];if(/iPhone|iPod|iPad/.test(navigator.userAgent))no.push('win98');
+ [C,P].forEach(function(a){for(var i=a.length-1;i>=0;i--)if(no.indexOf(a[i].id)>=0)a.splice(i,1)});
+}
+</script>
+<script>
 /* ---------- 검색: 이름 일부만 입력해도 목록 → 누르면 홈(index.html)에서 바로 실행 ---------- */
 const $=s=>document.querySelector(s);
 function icon(c){
@@ -136,7 +148,7 @@ function showRes(){
 }
 function sPick(i){
  const o=sList[i];if(!o)return;
- location.href='index.html?open='+encodeURIComponent(o.c.id);
+ location.href=LIST_PAGE+'?open='+encodeURIComponent(o.c.id);
 }
 function sMark(){S_RES.querySelectorAll('.it').forEach((b,i)=>b.classList.toggle('on',i===sIdx));const b=S_RES.querySelector('.it.on');b&&b.scrollIntoView({block:'nearest'})}
 S_IN.addEventListener('input',showRes);
