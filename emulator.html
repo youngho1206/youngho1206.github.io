@@ -1741,5 +1741,38 @@ var mode=ls.get('rpIcon','color');
 </script>
 <script src="pcnotice.js?v=2"></script>
 <script src="netplay.js?v=5"></script>
+<!-- 겨울 마을 스킨 (겉모습만 변경) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="wsticker" x="-30%" y="-30%" width="160%" height="160%" color-interpolation-filters="sRGB">
+<feMorphology in="SourceAlpha" operator="dilate" radius="1" result="a"/><feMorphology in="SourceAlpha" operator="dilate" radius="4" result="b"/><feMorphology in="SourceAlpha" operator="dilate" radius="5" result="c"/>
+<feFlood flood-color="#000"/><feComposite in2="c" operator="in" result="o"/><feFlood flood-color="#fff"/><feComposite in2="b" operator="in" result="w"/><feFlood flood-color="#000"/><feComposite in2="a" operator="in" result="i"/>
+<feMerge><feMergeNode in="o"/><feMergeNode in="w"/><feMergeNode in="i"/><feMergeNode in="SourceGraphic"/></feMerge></filter></svg>
+<style id="winterskin">
+#rp{--rpdef:url(emuwall/winter-pc.png)!important;image-rendering:pixelated;color:#fff3d6}
+@media (max-aspect-ratio:3/4){#rp{--rpdef:url(emuwall/winter-m.png)!important}}
+#rp img,#rp .rp-box{image-rendering:auto}
+#rp .stt{display:none}
+#rp .t1,#rp .t2{color:#fff3d6!important;text-shadow:-2px 0 #142a5c,2px 0 #142a5c,0 -2px #142a5c,0 3px #142a5c!important;background:none!important;-webkit-text-fill-color:#fff3d6}
+#rp .rp-nav,#rp .bk{background:#1d3d80!important;color:#fff!important;border:2px solid #fff!important;box-shadow:0 0 0 2px #8fd8ff,0 0 0 4px #142a5c!important;border-radius:6px}
+#rp .pn{background:rgba(20,42,92,.55)!important;border:3px solid #fff!important;box-shadow:0 0 0 3px #b9a8f0,0 0 0 6px #142a5c!important;border-radius:14px!important}
+#rp .rp-sec{color:#fff3d6!important;text-shadow:0 2px #142a5c}
+#rp .rp-grid{gap:20px 14px}
+#rp .rp-it{position:relative;background:linear-gradient(rgba(58,92,170,.95) 0 46%,rgba(29,53,112,.95) 46%)!important;border:3px solid #fff!important;border-radius:12px!important;box-shadow:0 0 0 3px #8fd8ff,0 0 0 5px #142a5c,0 8px 0 3px rgba(10,20,50,.45)!important;padding:14px 6px 8px!important;transition:transform .15s,filter .15s}
+#rp .rp-it::before{content:"";position:absolute;left:0;right:0;top:-8px;height:13px;background:radial-gradient(circle at 8px 4px,#fff 8px,transparent 9px) 0 0/20px 13px;pointer-events:none}
+#rp .rp-box{background:none!important;border:0!important;box-shadow:none!important}
+#rp .rp-it img{filter:url(#wsticker);transform:rotate(-4deg)}
+#rp .rp-it.img img{box-sizing:border-box;padding:6px}
+#rp .rp-nm{color:#fff3d6!important;text-shadow:0 2px #0b1740!important}
+#rp .rp-ft{color:#e4f6ff!important;text-shadow:0 1px #0b1740}
+@media (hover:hover){#rp .rp-it:hover{transform:translateY(-5px);filter:brightness(1.2)}}
+#rp .rp-it:focus-visible{outline:3px solid #ffd45e;outline-offset:6px}
+#rp .rp-it:active{transform:scale(.97)}
+#wsnow{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:-1}
+#wsnow i{position:absolute;top:-8px;width:4px;height:4px;background:#fff;animation:wfall linear infinite}
+@keyframes wfall{to{transform:translate(40px,105vh)}}
+@media (prefers-reduced-motion:reduce){#wsnow{display:none}}
+</style>
+<script>
+(function(){var w=document.createElement('div'),h='';w.id='wsnow';for(var i=0;i<45;i++){var d=8+Math.random()*9;h+='<i style="left:'+Math.random()*100+'%;animation-duration:'+d+'s;animation-delay:-'+Math.random()*d+'s"></i>'}w.innerHTML=h;document.getElementById('rp').prepend(w)})();
+</script>
 </body>
 </html>
